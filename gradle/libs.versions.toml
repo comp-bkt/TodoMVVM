@@ -12,6 +12,7 @@ material = "1.14.0"
 roomCommon = "2.8.5"
 roomRuntime = "2.8.5"
 roomCompiler = "2.8.5"
+ksp = "2.3.16"
 lifecycleViewModelktx="2.11.1"
 
 
@@ -37,4 +38,4 @@ androidx-core-testing = { module = "androidx.arch.core:core-testing", version.re
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-kotlin-kapt = {id = "org.jetbrains.kotlin.kapt" }
+ksp = {id = "com.google.devtools.ksp", version.ref="ksp" }
